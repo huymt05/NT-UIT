@@ -1,0 +1,13 @@
+# SSH keys
+nt-uit-nhom12
+nt-uit-nhom12.pub
+*.pem
+*.key
+
+# WireGuard config
+*.conf
+
+# Terraform local/state/secrets
+.terraform/
+*.tfstate
+*.tfstate.*

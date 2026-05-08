@@ -1,0 +1,11 @@
+aws_region          = "ap-southeast-1"
+project_name        = "nt-uit-nhom12"
+admin_public_ip     = "YOUR_PUBLIC_IP/32"
+ssh_public_key_path = "./nt-uit-nhom12.pub"
+
+vpc_cidr         = "10.30.0.0/16"
+main_campus_cidr = "10.40.0.0/16"
+q3_cidr          = "10.50.0.0/16"
+
+enable_site_to_site_vpn = false
+q3_public_ip            = ""
